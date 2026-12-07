@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 660" font-family="Helvetica, Arial, sans-serif">
+  <rect width="960" height="660" fill="#ffffff"/>
+  <text x="480" y="36" text-anchor="middle" font-size="22" font-weight="bold" fill="#222">XIAO ESP32-C6  ⇄  HLK-LD2410C wiring (Step 1: serial only)</text>
+
+  <!-- ================= XIAO ESP32-C6 (top view, USB-C up) ================= -->
+  <rect x="80" y="80" width="260" height="390" rx="14" fill="#1f5f3a" stroke="#0f3a22" stroke-width="3"/>
+  <rect x="175" y="62" width="70" height="30" rx="8" fill="#b8b8b8" stroke="#666" stroke-width="2"/>
+  <text x="210" y="82" text-anchor="middle" font-size="12" fill="#222">USB-C</text>
+  <text x="210" y="497" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f5f3a">Seeed XIAO ESP32-C6 (top view)</text>
+
+  <!-- left header -->
+  <g font-size="13" fill="#fff">
+    <circle cx="80" cy="130" r="7" fill="#d4a017"/><text x="96" y="134">D0 · GPIO0</text>
+    <circle cx="80" cy="180" r="7" fill="#d4a017"/><text x="96" y="184">D1 · GPIO1</text>
+    <circle cx="80" cy="230" r="7" fill="#d4a017"/><text x="96" y="234">D2 · GPIO2</text>
+    <circle cx="80" cy="280" r="7" fill="#d4a017"/><text x="96" y="284">D3 · GPIO21</text>
+    <circle cx="80" cy="330" r="7" fill="#d4a017"/><text x="96" y="334">D4 · GPIO22 SDA</text>
+    <circle cx="80" cy="380" r="7" fill="#d4a017"/><text x="96" y="384">D5 · GPIO23 SCL</text>
+    <circle cx="80" cy="430" r="9" fill="#2b7bd6" stroke="#fff" stroke-width="2"/><text x="96" y="434" font-weight="bold">D6 · GPIO16 TX</text>
+  </g>
+  <!-- right header -->
+  <g font-size="13" fill="#fff" text-anchor="end">
+    <circle cx="340" cy="130" r="9" fill="#d62b2b" stroke="#fff" stroke-width="2"/><text x="324" y="134" font-weight="bold">5V</text>
+    <circle cx="340" cy="180" r="9" fill="#222" stroke="#fff" stroke-width="2"/><text x="324" y="184" font-weight="bold">GND</text>
+    <circle cx="340" cy="230" r="7" fill="#d4a017"/><text x="324" y="234">3V3</text>
+    <circle cx="340" cy="280" r="9" fill="#e07b00" stroke="#fff" stroke-width="2"/><text x="324" y="284" font-weight="bold">GPIO18 · D10</text>
+    <circle cx="340" cy="330" r="7" fill="#d4a017"/><text x="324" y="334">GPIO20 · D9</text>
+    <circle cx="340" cy="380" r="7" fill="#d4a017"/><text x="324" y="384">GPIO19 · D8</text>
+    <circle cx="340" cy="430" r="9" fill="#1f9e4a" stroke="#fff" stroke-width="2"/><text x="324" y="434" font-weight="bold">RX GPIO17 · D7</text>
+  </g>
+
+  <!-- ================= HLK-LD2410C ================= -->
+  <rect x="640" y="110" width="260" height="270" rx="10" fill="#2a2a5a" stroke="#14143a" stroke-width="3"/>
+  <text x="800" y="160" text-anchor="middle" font-size="18" font-weight="bold" fill="#fff">HLK-LD2410C</text>
+  <text x="800" y="182" text-anchor="middle" font-size="12" fill="#ccd">24 GHz presence radar</text>
+  <text x="800" y="200" text-anchor="middle" font-size="12" fill="#ccd">(antenna side faces room)</text>
+  <text x="800" y="300" text-anchor="middle" font-size="11" fill="#ccd">UART 256000 baud, 8N1</text>
+  <text x="800" y="318" text-anchor="middle" font-size="11" fill="#ccd">3.3 V logic, 5 V supply</text>
+  <text x="800" y="350" text-anchor="middle" font-size="10" fill="#aab">5-pin header, drawn in logical order:</text>
+  <text x="800" y="364" text-anchor="middle" font-size="10" fill="#aab">match YOUR board by printed name</text>
+  <g font-size="13" fill="#fff">
+    <circle cx="640" cy="150" r="9" fill="#d62b2b" stroke="#fff" stroke-width="2"/><text x="656" y="154" font-weight="bold">VCC</text>
+    <circle cx="640" cy="195" r="9" fill="#222" stroke="#fff" stroke-width="2"/><text x="656" y="199" font-weight="bold">GND</text>
+    <circle cx="640" cy="240" r="9" fill="#e07b00" stroke="#fff" stroke-width="2"/><text x="656" y="244" font-weight="bold">OUT</text>
+    <circle cx="640" cy="295" r="9" fill="#1f9e4a" stroke="#fff" stroke-width="2"/><text x="656" y="299" font-weight="bold">TX</text>
+    <circle cx="640" cy="345" r="9" fill="#2b7bd6" stroke="#fff" stroke-width="2"/><text x="656" y="349" font-weight="bold">RX</text>
+  </g>
+
+  <!-- ================= wires ================= -->
+  <g fill="none" stroke-width="4" stroke-linejoin="round">
+    <path d="M349 130 H580 V150 H631" stroke="#d62b2b"/>
+    <path d="M349 180 H560 V195 H631" stroke="#222"/>
+    <path d="M631 240 H540 V280 H349" stroke="#e07b00"/>
+    <path d="M631 295 H520 V430 H349" stroke="#1f9e4a"/>
+    <path d="M71 430 H40 V530 H600 V345 H631" stroke="#2b7bd6"/>
+  </g>
+  <g font-size="12" font-weight="bold">
+    <text x="420" y="122" fill="#d62b2b">5 V power</text>
+    <text x="420" y="172" fill="#222">Ground</text>
+    <text x="372" y="272" fill="#e07b00">OUT: HIGH = present</text>
+    <text x="372" y="422" fill="#1f9e4a">radar TX → ESP RX</text>
+    <text x="300" y="522" fill="#2b7bd6">ESP TX → radar RX</text>
+  </g>
+
+  <!-- ================= notes ================= -->
+  <g font-size="13" fill="#333">
+    <text x="40" y="580">• TX always goes to RX (crossed). Data from radar: LD2410C TX → D7 (GPIO17). Commands to radar: D6 (GPIO16) → LD2410C RX.</text>
+    <text x="40" y="602">• OUT → D10 (GPIO18) is a simple yes/no presence signal; the code prints it next to the UART data so you can compare.</text>
+    <text x="40" y="624">• Power the radar from the XIAO 5V pin (USB VBUS). Do NOT use 3V3 for the radar.</text>
+    <text x="40" y="646">• The header pin order on your LD2410C may differ from this drawing: always wire by the names printed on the board.</text>
+  </g>
+</svg>
